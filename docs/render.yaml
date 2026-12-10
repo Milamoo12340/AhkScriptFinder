@@ -18,10 +18,11 @@ services:
         sync: true
       - key: AI_INTEGRATIONS_OPENAI_API_KEY
         sync: true
-      - key: OPEN_ROUTER_API_KEY
-        value: secrets.OPEN_ROUTER_API_KEY 
       - key: GITHUB_TOKEN
         sync: false
+      - key: OPEN_ROUTER_API_KEY
+        sync: true
+        
     healthCheckPath: /
 
 databases:
