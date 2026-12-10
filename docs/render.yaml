@@ -15,9 +15,11 @@ services:
           name: ahk-db
           property: connectionString
       - key: AI_INTEGRATIONS_OPENAI_BASE_URL
-        sync: false
+        sync: true
       - key: AI_INTEGRATIONS_OPENAI_API_KEY
-        sync: false
+        sync: true
+      - key: OPEN_ROUTER_API_KEY
+        value: secrets.OPEN_ROUTER_API_KEY 
       - key: GITHUB_TOKEN
         sync: false
     healthCheckPath: /
